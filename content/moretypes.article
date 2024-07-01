@@ -341,9 +341,9 @@ Goの関数は [[https://ja.wikipedia.org/wiki/クロージャ][クロージャ(
 
 * Exercise: Fibonacci closure
 
-関数を用いた面白い例を見てみましょう。
+関数を使って遊んでみましょう。
 
-`fibonacci` (フィボナッチ)関数を実装しましょう。この関数は、連続する[[https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%9C%E3%83%8A%E3%83%83%E3%83%81%E6%95%B0][フィボナッチ数]](0, 1, 1, 2, 3, 5, ...)を返す関数(クロージャ)を返します。
+連続する[[https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%9C%E3%83%8A%E3%83%83%E3%83%81%E6%95%B0][フィボナッチ数]](0, 1, 1, 2, 3, 5, ...)を返す関数(クロージャ)を返す、 `fibonacci` (フィボナッチ)関数を実装してください。
 
 .play moretypes/exercise-fibonacci-closure.go
 
